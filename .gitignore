@@ -23,3 +23,9 @@
 # OS-spezifisch
 **/.DS_Store
 **/Thumbs.db
+
+# Python
+venv/
+pythonSerialVenv/
+__pycache__/
+*.pyc
